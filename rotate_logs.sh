@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-
+set -euo pipefail
 shopt -s nullglob
 
 if [ $# -ne 2 ]; then
